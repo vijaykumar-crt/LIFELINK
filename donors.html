@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donor Directory | LifeLink</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">♥</span
+        ><span
+          >Life<span>Link</span><small>Blood Donation Network</small></span
+        ></a
+      ><button
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="nav">
+        <a href="index.html">Home</a><a href="camps.html">Camps</a
+        ><a href="register.html">Become a Donor</a
+        ><a class="active" href="donors.html">Find Donors</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-small header-cta" href="register.html">Join us ↗</a>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="eyebrow">THE LIFELINK COMMUNITY</div>
+        <h1>Meet our <em>donor community.</em></h1>
+        <p>
+          Explore donor entries registered in this browser's demonstration
+          database.
+        </p>
+        <div class="breadcrumb"><a href="index.html">Home</a> / Donors</div>
+      </section>
+      <section class="section">
+        <div class="directory-top">
+          <div>
+            <span class="eyebrow">DONOR DIRECTORY</span>
+            <h2>Find a helping <em>hand.</em></h2>
+          </div>
+          <a class="btn" href="register.html">Register as donor +</a>
+        </div>
+        <div class="directory-tools">
+          <input
+            id="donorSearch"
+            type="search"
+            placeholder="Search by name or city..."
+            aria-label="Search donors"
+          /><select id="bloodFilter" aria-label="Filter by blood group">
+            <option value="">All blood groups</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+          </select>
+        </div>
+        <div class="directory-count">
+          <span id="donorCount">0 donors</span
+          ><span>Demo records are stored locally in this browser.</span>
+        </div>
+        <div class="donor-grid" id="donorGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>♡</span>
+          <h3>No donor entries found</h3>
+          <p>
+            Try another search or register as the first donor in this browser.
+          </p>
+          <a class="text-link" href="register.html">Register now →</a>
+        </div>
+      </section>
+      <section class="disclaimer">
+        <b>Important:</b> This directory is a frontend demonstration, not a
+        verified blood-donor service. Do not use it for medical emergencies.
+        Contact an authorized hospital or blood bank for real assistance.
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand brand-light" href="index.html"
+        ><span class="brand-mark">♥</span
+        ><span
+          >Life<span>Link</span><small>Blood Donation Network</small></span
+        ></a
+      >
+      <p>Connecting kind hearts with a life-saving cause.</p>
+      <div>
+        <a href="camps.html">Camps</a><a href="register.html">Register</a
+        ><a href="donors.html">Donors</a><a href="contact.html">Contact</a>
+      </div>
+      <small
+        >© <span data-year></span> LifeLink. Student project
+        demonstration.</small
+      >
+    </footer>
+  </body>
+</html>
